@@ -10,7 +10,6 @@ Open the Python script in Visual Studio Code.
 Run the script to perform the analyses and generate the visualizations.
 ## Credits
 The dataset was obtained from Kaggle:
-[English Premier League Match Data 2000–2025](https://www.kaggle.com/datasets/marcohuiii/english-premier-league-epl-match-data-2000-2025)
-Uploaded by marcohuiii. Original data sourced from Football-Data.co.uk.
+[English Premier League Match Data 2000–2025](https://www.kaggle.com/datasets/marcohuiii/english-premier-league-epl-match-data-2000-2025). Original data sourced from Football-Data.co.uk.
 ## Licence
 [GPL v3.0](https://choosealicense.com/licenses/gpl-3.0/)
